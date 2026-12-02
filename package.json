@@ -1,6 +1,6 @@
 {
   "name": "UI test",
-  "type": "module",
+  "type": "commonjs",
   "devDependencies": {
     "@wdio/allure-reporter": "^10.2.0",
     "@wdio/cli": "^10.2.0",

@@ -1,6 +1,6 @@
- import { existsSync, mkdirSync } from 'node:fs';
- import allure from 'allure-commandline';
- export const config = {
+ const { existsSync, mkdirSync } =require('node:fs');
+ allure = require('allure-commandline');
+ exports.config = {
 
    
     //
