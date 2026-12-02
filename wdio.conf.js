@@ -25,7 +25,7 @@
     // of the config file unless it's absolute.
     //
     specs: [
-        './test/specs/**/*.js'
+        './test/features/**/*.feature'
     ],
     // Patterns to exclude.
     exclude: [
@@ -121,7 +121,7 @@
     //
     // Make sure you have the wdio adapter package for the specific framework installed
     // before running any tests.
-    framework: 'mocha',
+    framework: 'cucumber',
     
     //
     // The number of times to retry the entire specfile when it fails as a whole
@@ -147,9 +147,18 @@
 
     // Options to be passed to Mocha.
     // See the full list at http://mochajs.org/
-    mochaOpts: {
-        ui: 'bdd',
-        timeout: 60000
+    cucumberOpts: {
+          require: ['./test/step-definitions/**/*.steps.js'],
+          backtrace: false,
+          requireModule: [],
+          dryRun: false,
+          failFast: false,
+          snippets: true,
+          source: true,
+          strict: false,
+          tagExpression: '',
+          timeout: 60000,
+          ignoreUndefinedDefinitions: false,
     },
 
     //
